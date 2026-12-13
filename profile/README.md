@@ -12,5 +12,6 @@ Open-core software infrastructure, CI/CD automation, and EU regulatory verificat
 ## Platform & Sovereign EU Deployment
 
 - **Platform**: [koodikiht.dev](https://koodikiht.dev)
+- **Hugging Face**: [huggingface.co/koodikiht](https://huggingface.co/koodikiht)
 - **Cloud & Enterprise EU**: Continuous CI/CD runner with isolated EU GPU inference for false-positive triage, OASIS CSAF 2.0 VEX synthesis, and EU CRA / AI Act Annex IV dossiers.
 - **Contact**: `contact@koodikiht.dev`
